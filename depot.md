@@ -1,8 +1,8 @@
 # Übungsdepots (reine Simulation, keine Anlageberatung)
 
-Letzter Lauf: 13.12.2026 (Sonntag, nur Depot B, Lauf ohne Kursdaten, keine Orders)
+Letzter Lauf: 14.12.2026 (Montag, Lauf ohne Kursdaten, keine Orders, Einzahlung Depot A vom 13.12. nachgebucht)
 
-Vorheriger Lauf: 11.12.2026 (Freitag, Lauf ohne Kursdaten, keine Orders)
+Vorheriger Lauf: 13.12.2026 (Sonntag, nur Depot B, Lauf ohne Kursdaten, keine Orders)
 
 ## Regeln
 
@@ -29,7 +29,7 @@ Vorheriger Lauf: 11.12.2026 (Freitag, Lauf ohne Kursdaten, keine Orders)
 | Bargeld | | | | 1.710,77 | 17,1 % | |
 | **Summe** | | | | **9.976,32** | | **−0,24 %** |
 
-Eingezahlt: 10.500 EUR (inkl. Einzahlung 13.11.2026, siehe Verlauf). Bargeld seit 13.11.: 2.210,77 EUR (Kurse der Positionen weiter Stand 31.10.). Nächste Einzahlung: 13.12.2026.
+Eingezahlt: 11.000 EUR (inkl. Einzahlungen 13.11. und 13.12.2026, siehe Verlauf). Bargeld seit 13.12.: 2.710,77 EUR (Kurse der Positionen weiter Stand 31.10.; Positionen 8.265,55 + Bargeld = 10.976,32 EUR, alte Kurse). Nächste Einzahlung: 13.01.2027.
 
 ## Aktueller Bestand Depot B (Stand 01.11.2026)
 
@@ -50,17 +50,18 @@ Eingezahlt: 10.500 EUR (inkl. Einzahlung 17.11.2026, siehe Verlauf). Bargeld sei
 
 ## Termine
 - 13.11.2026: Einzahlung Depot A (+500 EUR) gebucht
-- 13.12.2026: nächste Einzahlung Depot A
+- 13.12.2026: Einzahlung Depot A (+500 EUR) gebucht (Lauf 14.12.)
+- 13.01.2027: nächste Einzahlung Depot A
 - 17.11.2026: Einzahlung Depot B (+500 EUR) gebucht
 - 17.12.2026: nächste Einzahlung Depot B
 - 18.11.2026: Nvidia-Quartalszahlen
 
 ## Offene Punkte
-- Netzwerkfreigabe fehlt: Die Cloud-Umgebung blockiert api.coingecko.com, ls-tc.de u. a. (403 bzw. Namensauflösung fehlgeschlagen). Ohne Freigabe dieser Domains sind keine Kurse abrufbar. Läufe vom 02.11., 03.11., 04.11., 05.11., 06.11., 08.11., 09.11., 10.11., 11.11., 12.11., 13.11., 15.11. , 16.11., 17.11., 18.11., 19.11., 20.11., 22.11., 23.11., 24.11., 25.11., 26.11., 27.11., 29.11., 30.11., 01.12., 02.12., 03.12., 07.12., 08.12., 09.12., 10.12., 11.12. und 13.12. (nur Depot B) blieben deshalb ohne Bewertung. Zusätzlich blockiert: boerse.de (Namensauflösung fehlgeschlagen).
+- Netzwerkfreigabe fehlt: Die Cloud-Umgebung blockiert api.coingecko.com, ls-tc.de u. a. (403 bzw. Namensauflösung fehlgeschlagen). Ohne Freigabe dieser Domains sind keine Kurse abrufbar. Läufe vom 02.11., 03.11., 04.11., 05.11., 06.11., 08.11., 09.11., 10.11., 11.11., 12.11., 13.11., 15.11. , 16.11., 17.11., 18.11., 19.11., 20.11., 22.11., 23.11., 24.11., 25.11., 26.11., 27.11., 29.11., 30.11., 01.12., 02.12., 03.12., 07.12., 08.12., 09.12., 10.12., 11.12. 13.12. (nur Depot B) und 14.12. blieben deshalb ohne Bewertung. Zusätzlich blockiert: boerse.de (Namensauflösung fehlgeschlagen).
 - Gold-Schlüsse vom 02.11. bis 09.11. (Regel 3.900 USD) nicht verlässlich geprüft (Websuche 10.11.: Gold laut Blogs/Portalen ca. 3.901 USD am 02.11., 4.018 am 04.11., 4.128 am 05.11., ca. 4.050 am 06.11., also vermutlich wieder über 3.900 USD; unbestätigt, Status daher unverändert); Status der Halbierungsregel unverändert.
 - Lilly liegt mit 29,8 % knapp unter der 30-%-Grenze. Bei weiterem Anstieg muss im nächsten Lauf die Grenze geprüft werden.
 
-- Depot A: Nach der Einzahlung vom 13.11. liegt Bargeld bei 2.210,77 EUR, grob 21 % (über dem Band 5–15 %), gerechnet mit Kursen vom 31.10. Sobald Kurse verfügbar sind, Anlage prüfen (Umschichten nur bei mehr als 5 Prozentpunkten Abweichung, das ist dann erfüllt). Läufe vom 13.11. ohne Bewertung.
+- Depot A: Nach der Einzahlung vom 13.11. liegt Bargeld bei 2.210,77 EUR, grob 21 % (über dem Band 5–15 %), gerechnet mit Kursen vom 31.10. Sobald Kurse verfügbar sind, Anlage prüfen (Umschichten nur bei mehr als 5 Prozentpunkten Abweichung, das ist dann erfüllt). Läufe vom 13.11. ohne Bewertung. Seit 13.12.: Bargeld 2.710,77 EUR (ca. 25 %).
 
 ## Verlauf
 
@@ -419,3 +420,12 @@ Die Datei wurde vom lokalen Rechner in das GitHub-Repository MatzeSKS/uebungsdep
 **Depot A:** nicht geprüft, Bestand und Bewertung unverändert.
 
 **Korrekturen:** keine.
+
+### 14.12.2026: Lauf 37 (Montag, Lauf ohne Kursdaten)
+**Kurse:** Keine abrufbar. api.coingecko.com und www.ls-tc.de: Proxy lehnt mit HTTP 403 ab. Websuche: Bitcoin nur Angaben vom 31.07./04.08.2026 (ca. 55.572 EUR, https://www.btc-echo.de/kurs/bitcoin) bzw. undatiert; Gold: ein Yahoo-Eintrag (COMEX Dez-26, ca. 4.342 USD) ohne Datum und ein Admiral-Markets-Wert vom 13.11. (3.881,60 USD). Nichts davon von heute, nicht verwendet. Gold-Schluss vom 11.12. nicht belegt; Status der Halbierungsregel unverändert.
+
+**Orders:** keine. Ohne verlässliche Kurse keine regelkonforme Entscheidung. Bestände und Bewertungen vom 31.10. (A) bzw. 01.11. (B) bleiben stehen.
+
+**Einzahlungen:** Depot A: +500 EUR für den 13.12.2026 (Sonntag) nachgebucht, Bargeld 2.210,77 → 2.710,77 EUR, eingezahlt gesamt 11.000 EUR. Depot B: keine fällig (nächste 17.12.2026).
+
+**Korrekturen:** Die in den Läufen vom 13.12. offen gebliebene Einzahlung Depot A ist hiermit gebucht.
