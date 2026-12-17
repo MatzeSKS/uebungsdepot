@@ -1,8 +1,8 @@
 # Übungsdepots (reine Simulation, keine Anlageberatung)
 
-Letzter Lauf: 16.12.2026 (Mittwoch, Lauf ohne Kursdaten, keine Orders)
+Letzter Lauf: 17.12.2026 (Donnerstag, Lauf ohne Kursdaten, keine Orders, Einzahlung Depot B gebucht)
 
-Vorheriger Lauf: 15.12.2026 (Dienstag, Lauf ohne Kursdaten, keine Orders)
+Vorheriger Lauf: 16.12.2026 (Mittwoch, Lauf ohne Kursdaten, keine Orders)
 
 ## Regeln
 
@@ -44,7 +44,7 @@ Eingezahlt: 11.000 EUR (inkl. Einzahlungen 13.11. und 13.12.2026, siehe Verlauf)
 | Bargeld | | | | 1.006,40 | 10,6 % | |
 | **Summe** | | | | **9.449,81** | | **−5,50 %** |
 
-Eingezahlt: 10.500 EUR (inkl. Einzahlung 17.11.2026, siehe Verlauf). Bargeld seit 17.11.: 1.506,40 EUR (Kurse der Positionen weiter Stand 01.11.). Nächste Einzahlung: 17.12.2026.
+Eingezahlt: 11.000 EUR (inkl. Einzahlungen 17.11. und 17.12.2026, siehe Verlauf). Bargeld seit 17.12.: 2.006,40 EUR (Kurse der Positionen weiter Stand 01.11.). Nächste Einzahlung: 17.01.2027 (Sonntag, Buchung im nächsten Lauf).
 
 **Beide Depots zusammen: 19.426,13 EUR bei 20.000 EUR eingezahlt (−573,87 EUR, −2,87 %).** Depot A mit dem Stand vom 31.10. (9.976,32 EUR), am 01.11. nicht neu bewertet.
 
@@ -53,11 +53,12 @@ Eingezahlt: 10.500 EUR (inkl. Einzahlung 17.11.2026, siehe Verlauf). Bargeld sei
 - 13.12.2026: Einzahlung Depot A (+500 EUR) gebucht (Lauf 14.12.)
 - 13.01.2027: nächste Einzahlung Depot A
 - 17.11.2026: Einzahlung Depot B (+500 EUR) gebucht
-- 17.12.2026: nächste Einzahlung Depot B
+- 17.12.2026: Einzahlung Depot B (+500 EUR) gebucht (Lauf 17.12.)
+- 17.01.2027: nächste Einzahlung Depot B
 - 18.11.2026: Nvidia-Quartalszahlen
 
 ## Offene Punkte
-- Netzwerkfreigabe fehlt: Die Cloud-Umgebung blockiert api.coingecko.com, ls-tc.de u. a. (403 bzw. Namensauflösung fehlgeschlagen). Ohne Freigabe dieser Domains sind keine Kurse abrufbar. Läufe vom 02.11., 03.11., 04.11., 05.11., 06.11., 08.11., 09.11., 10.11., 11.11., 12.11., 13.11., 15.11. , 16.11., 17.11., 18.11., 19.11., 20.11., 22.11., 23.11., 24.11., 25.11., 26.11., 27.11., 29.11., 30.11., 01.12., 02.12., 03.12., 07.12., 08.12., 09.12., 10.12., 11.12. 13.12. (nur Depot B) und 14.12., 15.12. und 16.12. blieben deshalb ohne Bewertung. Zusätzlich blockiert: boerse.de (Namensauflösung fehlgeschlagen).
+- Netzwerkfreigabe fehlt: Die Cloud-Umgebung blockiert api.coingecko.com, ls-tc.de u. a. (403 bzw. Namensauflösung fehlgeschlagen). Ohne Freigabe dieser Domains sind keine Kurse abrufbar. Läufe vom 02.11., 03.11., 04.11., 05.11., 06.11., 08.11., 09.11., 10.11., 11.11., 12.11., 13.11., 15.11. , 16.11., 17.11., 18.11., 19.11., 20.11., 22.11., 23.11., 24.11., 25.11., 26.11., 27.11., 29.11., 30.11., 01.12., 02.12., 03.12., 07.12., 08.12., 09.12., 10.12., 11.12. 13.12. (nur Depot B) und 14.12., 15.12., 16.12. und 17.12. blieben deshalb ohne Bewertung. Zusätzlich blockiert: boerse.de (Namensauflösung fehlgeschlagen).
 - Gold-Schlüsse vom 02.11. bis 09.11. (Regel 3.900 USD) nicht verlässlich geprüft (Websuche 10.11.: Gold laut Blogs/Portalen ca. 3.901 USD am 02.11., 4.018 am 04.11., 4.128 am 05.11., ca. 4.050 am 06.11., also vermutlich wieder über 3.900 USD; unbestätigt, Status daher unverändert); Status der Halbierungsregel unverändert.
 - Lilly liegt mit 29,8 % knapp unter der 30-%-Grenze. Bei weiterem Anstieg muss im nächsten Lauf die Grenze geprüft werden.
 
@@ -447,3 +448,12 @@ Die Datei wurde vom lokalen Rechner in das GitHub-Repository MatzeSKS/uebungsdep
 **Einzahlungen:** keine fällig. Depot B: nächste Einzahlung 17.12.2026 (Donnerstag, +500 EUR, wird im Lauf vom 17.12. gebucht). Depot A: 13.01.2027.
 
 **Korrekturen:** keine. Der Checkout stand wieder auf losem HEAD; der Lauf wurde auf master gesetzt.
+
+### 17.12.2026: Lauf 40 (Donnerstag, Lauf ohne Kursdaten)
+**Kurse:** Keine abrufbar. api.coingecko.com und www.ls-tc.de: Proxy lehnt mit HTTP 403 ab (curl Status 000). Websuche: nur nicht tagesgenaue Angaben (cash-online.de: Bitcoin ca. 46.941 USD am 10.12., Gold ca. 3.705-3.714 USD, ohne Uhrzeit/Börsenplatz, nicht von heute; weitere Treffer aus 2025/Anfang 2026). Nichts davon verwendet. Der Gold-Schluss vom 16.12. ist unbekannt, Status der Halbierungsregel unverändert (Hinweis: die Quelle deutet auf Gold unter 3.900 USD, ungeprüft).
+
+**Orders:** keine. Ohne verlässliche Kurse keine regelkonforme Entscheidung. Bestände und Bewertungen vom 31.10. (A) bzw. 01.11. (B) bleiben stehen. Nvidia-Zahlen vom 18.11. weiterhin nicht geprüft.
+
+**Einzahlungen:** Depot B: +500 EUR am 17.12.2026 gebucht, Bargeld 1.506,40 -> 2.006,40 EUR, eingezahlt 11.000 EUR. Depot A: nächste Einzahlung 13.01.2027. Depot B: nächste 17.01.2027 (Sonntag).
+
+**Korrekturen:** keine.
