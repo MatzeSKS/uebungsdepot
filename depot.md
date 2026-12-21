@@ -1,8 +1,8 @@
 # Übungsdepots (reine Simulation, keine Anlageberatung)
 
-Letzter Lauf: 18.12.2026 (Freitag, Lauf ohne Kursdaten, keine Orders)
+Letzter Lauf: 21.12.2026 (Montag, Lauf ohne Kursdaten, keine Orders)
 
-Vorheriger Lauf: 17.12.2026 (Donnerstag, Lauf ohne Kursdaten, keine Orders, Einzahlung Depot B gebucht)
+Vorheriger Lauf: 18.12.2026 (Freitag, Lauf ohne Kursdaten, keine Orders)
 
 ## Regeln
 
@@ -466,3 +466,12 @@ Die Datei wurde vom lokalen Rechner in das GitHub-Repository MatzeSKS/uebungsdep
 **Einzahlungen:** keine fällig (nächste 13.01.2027 Depot A, 17.01.2027 Depot B).
 
 **Korrekturen:** keine. Der Checkout stand auf losem HEAD; der Lauf wurde auf master gesetzt.
+
+### 21.12.2026: Lauf 42 (Montag, Lauf ohne Kursdaten)
+**Kurse:** Keine abrufbar. api.coingecko.com und www.ls-tc.de: Proxy lehnt mit HTTP 403 ab (curl Status 000). Websuche (Bitcoin EUR, Gold-Schluss 19.12.): nur undatierte bzw. veraltete Werte (BTC ca. 55.000-59.000 EUR, Stand Juli/August 2026; Gold-Treffer aus 2025 oder ohne Datum). Nichts davon für Bewertung oder Orders verwendet. Gold-Status unverändert: kein belegter Schluss über 3.900 USD seit 31.10., Halbierungsregel inaktiv.
+
+**Orders:** keine. Ohne verlässliche Kurse keine regelkonforme Entscheidung (Verlustgrenzen, Bänder, Goldregel nicht prüfbar). Bestände und Bewertungen bleiben auf Stand 31.10. (A) bzw. 01.11. (B). Nvidia-Zahlen vom 18.11. weiterhin nicht geprüft.
+
+**Einzahlungen:** keine fällig (nächste 13.01.2027 Depot A, 17.01.2027 Depot B).
+
+**Korrekturen:** keine.
