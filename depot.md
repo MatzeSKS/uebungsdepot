@@ -1,8 +1,8 @@
 # Übungsdepots (reine Simulation, keine Anlageberatung)
 
-Letzter Lauf: 25.12.2026 (Freitag, 1. Weihnachtstag, Lauf ohne Kursdaten, keine Orders)
+Letzter Lauf: 27.12.2026 (Sonntag, nur Depot B, Lauf ohne Kursdaten, keine Orders)
 
-Vorheriger Lauf: 24.12.2026 (Donnerstag, Lauf ohne Kursdaten, keine Orders)
+Vorheriger Lauf: 25.12.2026 (Freitag, 1. Weihnachtstag, Lauf ohne Kursdaten, keine Orders)
 
 ## Regeln
 
@@ -58,7 +58,7 @@ Eingezahlt: 11.000 EUR (inkl. Einzahlungen 17.11. und 17.12.2026, siehe Verlauf)
 - 18.11.2026: Nvidia-Quartalszahlen
 
 ## Offene Punkte
-- Netzwerkfreigabe fehlt: Die Cloud-Umgebung blockiert api.coingecko.com, ls-tc.de u. a. (403 bzw. Namensauflösung fehlgeschlagen). Ohne Freigabe dieser Domains sind keine Kurse abrufbar. Läufe vom 02.11., 03.11., 04.11., 05.11., 06.11., 08.11., 09.11., 10.11., 11.11., 12.11., 13.11., 15.11. , 16.11., 17.11., 18.11., 19.11., 20.11., 22.11., 23.11., 24.11., 25.11., 26.11., 27.11., 29.11., 30.11., 01.12., 02.12., 03.12., 07.12., 08.12., 09.12., 10.12., 11.12. 13.12. (nur Depot B) und 14.12., 15.12., 16.12. 17.12., 18.12., 21.12., 23.12., 24.12. und 25.12. blieben deshalb ohne Bewertung. Zusätzlich blockiert: boerse.de (Namensauflösung fehlgeschlagen).
+- Netzwerkfreigabe fehlt: Die Cloud-Umgebung blockiert api.coingecko.com, ls-tc.de u. a. (403 bzw. Namensauflösung fehlgeschlagen). Ohne Freigabe dieser Domains sind keine Kurse abrufbar. Läufe vom 02.11., 03.11., 04.11., 05.11., 06.11., 08.11., 09.11., 10.11., 11.11., 12.11., 13.11., 15.11. , 16.11., 17.11., 18.11., 19.11., 20.11., 22.11., 23.11., 24.11., 25.11., 26.11., 27.11., 29.11., 30.11., 01.12., 02.12., 03.12., 07.12., 08.12., 09.12., 10.12., 11.12. 13.12. (nur Depot B) und 14.12., 15.12., 16.12. 17.12., 18.12., 21.12., 23.12., 24.12., 25.12. und 27.12. (nur Depot B) blieben deshalb ohne Bewertung. Zusätzlich blockiert: boerse.de (Namensauflösung fehlgeschlagen).
 - Gold-Schlüsse vom 02.11. bis 09.11. (Regel 3.900 USD) nicht verlässlich geprüft (Websuche 10.11.: Gold laut Blogs/Portalen ca. 3.901 USD am 02.11., 4.018 am 04.11., 4.128 am 05.11., ca. 4.050 am 06.11., also vermutlich wieder über 3.900 USD; unbestätigt, Status daher unverändert); Status der Halbierungsregel unverändert.
 - Lilly liegt mit 29,8 % knapp unter der 30-%-Grenze. Bei weiterem Anstieg muss im nächsten Lauf die Grenze geprüft werden.
 
@@ -502,3 +502,12 @@ Die Datei wurde vom lokalen Rechner in das GitHub-Repository MatzeSKS/uebungsdep
 **Einzahlungen:** keine fällig (nächste 13.01.2027 Depot A, 17.01.2027 Depot B).
 
 **Korrekturen:** keine.
+
+### 27.12.2026: Lauf 46 (Sonntag, nur Depot B, Lauf ohne Kursdaten)
+**Kurse:** Keine abrufbar. api.coingecko.com: Proxy lehnt mit HTTP 403 ab (curl Status 000). Websuche (Bitcoin/Ethereum EUR, 27.12.2026): nur Stand 04.08.2026 (BTC 55.155 EUR, ETH 1.611,71 EUR) bzw. undatierte, widersprüchliche Werte (https://www.onvista.de/kryptowaehrungen/Bitcoin-Euro-BTC-EUR, https://www.boerse-express.com/boerse/kryptowaehrungen). Nichts davon verwendet, nicht von heute.
+
+**Orders:** keine. Ohne verlässliche Kurse keine regelkonforme Entscheidung (Bänder, Verlustgrenze 30 % nicht prüfbar). Bestand und Bewertung Depot B bleiben auf Stand 01.11. Depot A wurde in diesem Lauf nicht geprüft, Bestand und Bewertung unverändert.
+
+**Einzahlungen:** keine fällig (17.12. gebucht, nächste 17.01.2027, Sonntag, Buchung im nächsten Lauf nach dem 17.01.).
+
+**Korrekturen:** keine. Der Checkout stand auf losem HEAD; der Lauf wurde auf master gesetzt (Standard-Branch ist master, nicht main).
