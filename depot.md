@@ -1,8 +1,8 @@
 # Übungsdepots (reine Simulation, keine Anlageberatung)
 
-Letzter Lauf: 28.12.2026 (Montag, Lauf ohne Kursdaten, keine Orders)
+Letzter Lauf: 29.12.2026 (Dienstag, Lauf ohne Kursdaten, keine Orders)
 
-Vorheriger Lauf: 27.12.2026 (Sonntag, nur Depot B, Lauf ohne Kursdaten, keine Orders)
+Vorheriger Lauf: 28.12.2026 (Montag, Lauf ohne Kursdaten, keine Orders)
 
 ## Regeln
 
@@ -58,7 +58,7 @@ Eingezahlt: 11.000 EUR (inkl. Einzahlungen 17.11. und 17.12.2026, siehe Verlauf)
 - 18.11.2026: Nvidia-Quartalszahlen
 
 ## Offene Punkte
-- Netzwerkfreigabe fehlt: Die Cloud-Umgebung blockiert api.coingecko.com, ls-tc.de u. a. (403 bzw. Namensauflösung fehlgeschlagen). Ohne Freigabe dieser Domains sind keine Kurse abrufbar. Läufe vom 02.11., 03.11., 04.11., 05.11., 06.11., 08.11., 09.11., 10.11., 11.11., 12.11., 13.11., 15.11. , 16.11., 17.11., 18.11., 19.11., 20.11., 22.11., 23.11., 24.11., 25.11., 26.11., 27.11., 29.11., 30.11., 01.12., 02.12., 03.12., 07.12., 08.12., 09.12., 10.12., 11.12. 13.12. (nur Depot B) und 14.12., 15.12., 16.12. 17.12., 18.12., 21.12., 23.12., 24.12., 25.12. 27.12. (nur Depot B) und 28.12. blieben deshalb ohne Bewertung. Zusätzlich blockiert: boerse.de (Namensauflösung fehlgeschlagen).
+- Netzwerkfreigabe fehlt: Die Cloud-Umgebung blockiert api.coingecko.com, ls-tc.de u. a. (403 bzw. Namensauflösung fehlgeschlagen). Ohne Freigabe dieser Domains sind keine Kurse abrufbar. Läufe vom 02.11., 03.11., 04.11., 05.11., 06.11., 08.11., 09.11., 10.11., 11.11., 12.11., 13.11., 15.11. , 16.11., 17.11., 18.11., 19.11., 20.11., 22.11., 23.11., 24.11., 25.11., 26.11., 27.11., 29.11., 30.11., 01.12., 02.12., 03.12., 07.12., 08.12., 09.12., 10.12., 11.12. 13.12. (nur Depot B) und 14.12., 15.12., 16.12. 17.12., 18.12., 21.12., 23.12., 24.12., 25.12. 27.12. (nur Depot B), 28.12. und 29.12. blieben deshalb ohne Bewertung. Zusätzlich blockiert: boerse.de (Namensauflösung fehlgeschlagen).
 - Gold-Schlüsse vom 02.11. bis 09.11. (Regel 3.900 USD) nicht verlässlich geprüft (Websuche 10.11.: Gold laut Blogs/Portalen ca. 3.901 USD am 02.11., 4.018 am 04.11., 4.128 am 05.11., ca. 4.050 am 06.11., also vermutlich wieder über 3.900 USD; unbestätigt, Status daher unverändert); Status der Halbierungsregel unverändert.
 - Lilly liegt mit 29,8 % knapp unter der 30-%-Grenze. Bei weiterem Anstieg muss im nächsten Lauf die Grenze geprüft werden.
 
@@ -514,6 +514,15 @@ Die Datei wurde vom lokalen Rechner in das GitHub-Repository MatzeSKS/uebungsdep
 
 ### 28.12.2026: Lauf 47 (Montag, Lauf ohne Kursdaten)
 **Kurse:** Keine abrufbar. api.coingecko.com und www.ls-tc.de: Proxy lehnt mit HTTP 403 ab (curl Status 000). Websuche Bitcoin: kein Kurs vom 28.12.; nur BTC-ECHO 55.571,53 EUR vom 04.08.2026 (https://www.btc-echo.de/kurs/bitcoin) und undatierte Werte (ca. 55.000-59.000 EUR), nicht verwendet. Gold (Websuche): kein offizieller Schluss vom 24.12.; intraday am 24.12. ca. 3.633-3.660 USD (COMEX ca. 3.645 USD um 16:53 MEZ; https://aktiencheck.de/artikel/goldpreis-heiligabend-jahresbilanz-minus-16-prozent-fed-januar-24-12-2026-22-uhr, https://financefeeds.com/de/goldpreis-heute-3650-heiligabend-core-pce/), Schluss 18.12. ca. 3.654,53 USD. Sekundärquellen, nur zur Orientierung, nicht für Orders verwendet. Gold liegt demnach klar unter 3.900 USD, ein Schluss darüber ist nicht belegt, Halbierungsregel bleibt inaktiv (kein erneutes Halbieren).
+
+**Orders:** keine. Ohne verlässliche Kurse keine regelkonforme Entscheidung. Bestände und Bewertungen bleiben auf Stand 31.10. (A) bzw. 01.11. (B). Nvidia-Zahlen vom 18.11. weiterhin nicht geprüft.
+
+**Einzahlungen:** keine fällig (nächste 13.01.2027 Depot A, 17.01.2027 Depot B, Sonntag).
+
+**Korrekturen:** keine.
+
+### 29.12.2026: Lauf 48 (Dienstag, Lauf ohne Kursdaten)
+**Kurse:** Keine abrufbar. api.coingecko.com und www.ls-tc.de: Proxy lehnt mit HTTP 403 ab (curl Status 000). Websuche Bitcoin: kein Kurs vom 29.12.; nur BTC-ECHO 55.571,53 EUR vom 04.08.2026 (https://www.btc-echo.de/kurs/bitcoin) und undatierte Werte (ca. 55.000-59.000 EUR, einmal 80.226 EUR), nicht verwendet. Gold-Status unverändert: kein belegter Schluss über 3.900 USD seit 31.10., Halbierungsregel inaktiv.
 
 **Orders:** keine. Ohne verlässliche Kurse keine regelkonforme Entscheidung. Bestände und Bewertungen bleiben auf Stand 31.10. (A) bzw. 01.11. (B). Nvidia-Zahlen vom 18.11. weiterhin nicht geprüft.
 
